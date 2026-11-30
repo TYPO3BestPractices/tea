@@ -47,7 +47,7 @@
 		"typo3/cms-frontend": "^13.4.35 || ^14.3.9"
 	},
 	"require-dev": {
-		"ergebnis/composer-normalize": "2.58.0",
+		"ergebnis/composer-normalize": "2.59.0",
 		"ergebnis/phpstan-rules": "2.19.0",
 		"friendsofphp/php-cs-fixer": "3.95.32",
 		"helmich/typo3-typoscript-lint": "3.3.0",
