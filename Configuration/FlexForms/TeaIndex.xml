@@ -8,20 +8,6 @@
                 </sheetTitle>
                 <type>array</type>
                 <el>
-                    <settings.singleViewPageUid>
-                        <label>
-                            LLL:EXT:tea/Resources/Private/Language/locallang.xlf:plugin.tea_index.settings.pagesAndFolders.singleViewPageUid
-                        </label>
-                        <config>
-                            <type>group</type>
-                            <internal_type>db</internal_type>
-                            <allowed>pages</allowed>
-                            <size>1</size>
-                            <minitems>1</minitems>
-                            <maxitems>1</maxitems>
-                            <hideSuggest>1</hideSuggest>
-                        </config>
-                    </settings.singleViewPageUid>
                     <persistence.storagePid>
                         <label>
                             LLL:EXT:tea/Resources/Private/Language/locallang.xlf:plugin.tea_index.settings.pagesAndFolders.storagePid

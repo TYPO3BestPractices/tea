@@ -16,20 +16,9 @@ ExtensionUtility::configurePlugin(
     'TeaIndex',
     // all actions
     [
-        TeaController::class => 'index',
+        TeaController::class => 'index,show',
     ],
     // non-cacheable actions
-    [
-        TeaController::class => '',
-    ],
-    ExtensionUtility::PLUGIN_TYPE_CONTENT_ELEMENT
-);
-ExtensionUtility::configurePlugin(
-    'Tea',
-    'TeaShow',
-    [
-        TeaController::class => 'show',
-    ],
     [
         TeaController::class => '',
     ],
