@@ -14,6 +14,7 @@ Detailed documentation of all subaspects of testing:
    TechnicalBackground/PHPVersionSupport
    TechnicalBackground/ReleaseBranchingStrategy
    TechnicalBackground/CommandController
+   TechnicalBackground/DashboardWidget
    TechnicalBackground/Running
    TechnicalBackground/ContinuousIntegration
    TechnicalBackground/Documentation

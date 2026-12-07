@@ -13,6 +13,9 @@ $EM_CONF[$_EXTKEY] = [
             'fluid' => '13.4.40-14.3.99',
             'frontend' => '13.4.40-14.3.99',
         ],
+        'suggests' => [
+            'dashboard' => '13.4.40-14.3.99',
+        ],
     ],
     'state' => 'stable',
     'author' => 'Oliver Klee, Daniel Siepmann, Łukasz Uznański',

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en" target-language="de" original="EXT:tea/Resources/Private/Language/de.locallang_dashboard.xlf" datatype="plaintext" date="2026-12-07T12:00:00Z">
+    <header/>
+    <body>
+      <trans-unit id="widget_group.tea" approved="yes">
+        <source>Tea</source>
+        <target>Tee</target>
+      </trans-unit>
+      <trans-unit id="widget.teaList.title" approved="yes">
+        <source>Teas</source>
+        <target>Tees</target>
+      </trans-unit>
+      <trans-unit id="widget.teaList.description" approved="yes">
+        <source>Lists all teas from all pages of the installation.</source>
+        <target>Listet alle Tees von allen Seiten der Installation auf.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

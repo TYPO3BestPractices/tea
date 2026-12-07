@@ -7,6 +7,8 @@ This project adheres to [Semantic Versioning](https://semver.org/).
 
 ### Added
 
+- Add a dashboard widget that lists all teas (#2529)
+
 ### Changed
 
 ### Cleanup

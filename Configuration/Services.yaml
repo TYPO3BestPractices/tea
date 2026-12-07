@@ -6,7 +6,10 @@ services:
 
   TTN\Tea\:
     resource: '../Classes/*'
-    exclude: '../Classes/Domain/Model/*'
+    exclude:
+      - '../Classes/Domain/Model/*'
+      # Depends on the suggested EXT:dashboard, registered conditionally in Services.php.
+      - '../Classes/Dashboard/*'
 
   TTN\Tea\Command\CreateTestDataCommand:
     tags:
@@ -15,3 +18,4 @@ services:
         description: 'Create test data in existing sysfolder'
 
 # For more a complex services configuration, you can use Services.php.
+# It is used for the dashboard widget, which is only registered if EXT:dashboard is available.
