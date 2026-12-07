@@ -684,7 +684,6 @@ mkdir -p .Build/public/typo3temp/var/tests
 IMAGE_PHP="ghcr.io/typo3/core-testing-$(echo "php${PHP_VERSION}" | sed -e 's/\.//'):latest"
 IMAGE_NODEJS="ghcr.io/typo3/core-testing-nodejs24:1.1"
 IMAGE_SHELLCHECK="docker.io/koalaman/shellcheck:v0.11.0"
-IMAGE_RSTRENDERING="ghcr.io/typo3-documentation/render-guides:0.47.5"
 IMAGE_MARIADB="docker.io/mariadb:${DBMS_VERSION}"
 IMAGE_MYSQL="docker.io/mysql:${DBMS_VERSION}"
 IMAGE_POSTGRES="docker.io/postgres:${DBMS_VERSION}-alpine"
@@ -696,6 +695,8 @@ POSTGRES_TMPFS_MOUNT="/var/lib/postgresql/data"
 if [ "${DBMS}" = "postgres" ] && [ "${DBMS_VERSION}" -ge 18 ]; then
     POSTGRES_TMPFS_MOUNT="/var/lib/postgresql"
 fi
+# Not a bug; render-guides has no "1.x" release yet.
+IMAGE_RSTRENDERING="ghcr.io/typo3-documentation/render-guides:0.47.5"
 
 # Remove handled options and leaving the rest in the line, so it can be passed raw to commands
 shift $((OPTIND - 1))
