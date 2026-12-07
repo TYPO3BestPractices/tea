@@ -6,8 +6,6 @@ use TTN\Tea\Controller\FrontEndEditorController;
 use TTN\Tea\Controller\TeaController;
 use TYPO3\CMS\Extbase\Utility\ExtensionUtility;
 
-defined('TYPO3') || die('Access denied.');
-
 // This makes the plugin available for front-end rendering.
 ExtensionUtility::configurePlugin(
     // extension name, matching the PHP namespaces (but without the vendor)
