@@ -41,7 +41,7 @@ call_user_func(
                 // plugin title, as visible in the drop-down in the BE
                 'LLL:EXT:tea/Resources/Private/Language/locallang.xlf:plugin.' . $plugin,
                 // the icon visible in the drop-down in the BE
-                'EXT:tea/Resources/Public/Icons/Extension.svg',
+                'tx-tea-plugin',
                 'tea',
             );
 
