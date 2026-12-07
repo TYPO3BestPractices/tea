@@ -1,0 +1,17 @@
+services:
+  _defaults:
+    autowire: true
+    autoconfigure: true
+    public: false
+
+  TTN\Tea\:
+    resource: '../Classes/*'
+    exclude: '../Classes/Domain/Model/*'
+
+  TTN\Tea\Command\CreateTestDataCommand:
+    tags:
+      - name: console.command
+        command: 'tea:create-test-data'
+        description: 'Create test data in existing sysfolder'
+
+# For more a complex services configuration, you can use Services.php.
