@@ -47,7 +47,7 @@ jobs:
             php-version: "8.2"
             composer-dependencies: Max
           - typo3-version: "14.3"
-            php-version: "8.5"
+            php-version: "8.6"
             composer-dependencies: Max
   phpstan:
     name: PHPStan code quality checks
@@ -295,6 +295,12 @@ jobs:
           - typo3-version: "13.4"
             php-version: "8.5"
             composer-dependencies: Max
+          - typo3-version: "13.4"
+            php-version: "8.6"
+            composer-dependencies: Min
+          - typo3-version: "13.4"
+            php-version: "8.6"
+            composer-dependencies: Max
           - typo3-version: "14.3"
             php-version: "8.2"
             composer-dependencies: Min
@@ -306,6 +312,12 @@ jobs:
             composer-dependencies: Min
           - typo3-version: "14.3"
             php-version: "8.5"
+            composer-dependencies: Max
+          - typo3-version: "14.3"
+            php-version: "8.6"
+            composer-dependencies: Min
+          - typo3-version: "14.3"
+            php-version: "8.6"
             composer-dependencies: Max
   functional-tests:
     name: Functional tests
@@ -343,23 +355,23 @@ jobs:
             dbms: "sqlite"
             composer-dependencies: Max
           - typo3-version: "13.4"
-            php-version: "8.5"
+            php-version: "8.6"
             dbms: "sqlite"
             composer-dependencies: Min
           - typo3-version: "13.4"
-            php-version: "8.5"
+            php-version: "8.6"
             dbms: "sqlite"
             composer-dependencies: Max
           - typo3-version: "13.4"
-            php-version: "8.5"
+            php-version: "8.6"
             dbms: "mariadb"
             composer-dependencies: Max
           - typo3-version: "13.4"
-            php-version: "8.5"
+            php-version: "8.6"
             dbms: "mysql"
             composer-dependencies: Max
           - typo3-version: "13.4"
-            php-version: "8.5"
+            php-version: "8.6"
             dbms: "postgres"
             composer-dependencies: Max
           - typo3-version: "14.3"
@@ -371,23 +383,23 @@ jobs:
             dbms: "sqlite"
             composer-dependencies: Max
           - typo3-version: "14.3"
-            php-version: "8.5"
+            php-version: "8.6"
             dbms: "sqlite"
             composer-dependencies: Min
           - typo3-version: "14.3"
-            php-version: "8.5"
+            php-version: "8.6"
             dbms: "sqlite"
             composer-dependencies: Max
           - typo3-version: "14.3"
-            php-version: "8.5"
+            php-version: "8.6"
             dbms: "mariadb"
             composer-dependencies: Max
           - typo3-version: "14.3"
-            php-version: "8.5"
+            php-version: "8.6"
             dbms: "mysql"
             composer-dependencies: Max
           - typo3-version: "14.3"
-            php-version: "8.5"
+            php-version: "8.6"
             dbms: "postgres"
             composer-dependencies: Max
   shellcheck:
@@ -469,6 +481,6 @@ jobs:
           # the same installed dependency set. Collect the coverage for one TYPO3 and one PHP
           # version only rather than across the test matrix above.
           - typo3-version: "14.3"
-            php-version: "8.5"
+            php-version: "8.6"
             dbms: "sqlite"
             composer-dependencies: Max
