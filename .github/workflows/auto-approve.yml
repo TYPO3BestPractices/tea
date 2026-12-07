@@ -1,4 +1,5 @@
-# https://docs.github.com/en/github-ae@latest/code-security/dependabot/working-with-dependabot/automating-dependabot-with-github-actions
+# https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax
+
 name: auto-approve
 
 on:
