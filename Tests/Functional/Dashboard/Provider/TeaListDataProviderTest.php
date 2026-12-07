@@ -52,8 +52,6 @@ final class TeaListDataProviderTest extends FunctionalTestCase
 
         $items = $this->subject->getItems();
 
-        self::assertCount(2, $items);
-        self::assertContains('Assam', $items);
-        self::assertContains('Darjeeling', $items);
+        self::assertSame(['Darjeeling', 'Assam'], $items);
     }
 }

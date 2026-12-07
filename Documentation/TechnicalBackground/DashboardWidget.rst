@@ -20,7 +20,7 @@ Registration in the Services files
 ==================================
 
 The general service configuration is in :file:`Configuration/Services.yaml`.
-The widget is registered in :file:`Configuration/Services.php`, because it
+The widget is registered in :file:`Configuration/Services.php` as it
 needs a conditional registration, which YAML cannot express. It uses the
 :yaml:`dashboard.widget` service tag. The tag defines the identifier, the
 widget group, the title, the description, the icon and the size.
@@ -42,4 +42,5 @@ group "Tea". The group is registered in
 .. seealso::
 
    For further details read the chapter about
-   :ref:`dashboard widgets <t3dashboard:start>` in the dashboard manual.
+   `dashboard widgets <https://docs.typo3.org/c/typo3/cms-dashboard/main/en-us/>`__
+   in the dashboard manual.

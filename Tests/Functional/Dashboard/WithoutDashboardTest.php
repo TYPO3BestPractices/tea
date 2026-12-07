@@ -22,6 +22,8 @@ final class WithoutDashboardTest extends FunctionalTestCase
 {
     protected array $testExtensionsToLoad = ['ttn/tea'];
 
+    protected bool $initializeDatabase = false;
+
     #[Test]
     public function dashboardIsNotLoaded(): void
     {
