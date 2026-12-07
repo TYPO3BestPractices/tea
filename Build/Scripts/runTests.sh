@@ -410,8 +410,8 @@ cgl() {
      if [ -n "${CGLCHECK_DRY_RUN}" ]; then
          CGLCHECK_DRY_RUN="--dry-run --diff"
      fi
-     COMMAND="php -dxdebug.mode=off .Build/bin/php-cs-fixer fix -v ${CGLCHECK_DRY_RUN} --config=Build/php-cs-fixer/config.php"
-     ${CONTAINER_BIN} run ${CONTAINER_COMMON_PARAMS} --name cgl-${SUFFIX} ${IMAGE_PHP} ${COMMAND}
+     COMMAND=(php -dxdebug.mode=off .Build/bin/php-cs-fixer fix -v ${CGLCHECK_DRY_RUN} --config=Build/php-cs-fixer/config.php "$@")
+     ${CONTAINER_BIN} run ${CONTAINER_COMMON_PARAMS} --name cgl-${SUFFIX} ${IMAGE_PHP} "${COMMAND[@]}"
 }
 
 composerNormalize() {
@@ -494,8 +494,8 @@ rector() {
     if [ -n "${CGLCHECK_DRY_RUN}" ]; then
         CGLCHECK_DRY_RUN="--dry-run"
     fi
-    COMMAND=".Build/bin/rector process ${CGLCHECK_DRY_RUN} --config=Build/rector/config.php"
-    ${CONTAINER_BIN} run ${CONTAINER_COMMON_PARAMS} --name rector-${SUFFIX} ${IMAGE_PHP} ${COMMAND}
+    COMMAND=(.Build/bin/rector process ${CGLCHECK_DRY_RUN} --config=Build/rector/config.php "$@")
+    ${CONTAINER_BIN} run ${CONTAINER_COMMON_PARAMS} --name rector-${SUFFIX} ${IMAGE_PHP} "${COMMAND[@]}"
 }
 
 # Test if at least one of the supported container binaries exists, else exit out with error
@@ -749,7 +749,7 @@ fi
 # Suite execution
 case ${TEST_SUITE} in
     cgl)
-        cgl
+        cgl "$@"
         SUITE_EXIT_CODE=$?
         ;;
     checkIntegrityXliff)
@@ -957,7 +957,7 @@ case ${TEST_SUITE} in
         SUITE_EXIT_CODE=$?
         ;;
     rector)
-        rector
+        rector "$@"
         SUITE_EXIT_CODE=$?
         ;;
     shellcheck)
