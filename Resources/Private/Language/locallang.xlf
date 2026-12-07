@@ -3,29 +3,20 @@
   <file source-language="en" datatype="plaintext" original="EXT:tea/Resources/Private/Language/locallang.xlf" date="2026-06-01T11:55:00Z">
     <header/>
     <body>
-      <trans-unit id="plugin.tea_index">
-        <source>Tea list</source>
+      <trans-unit id="plugin.tea_index" approved="yes">
+        <source>Tea plugin</source>
       </trans-unit>
-      <trans-unit id="plugin.tea_index.description">
-        <source>List of all teas</source>
+      <trans-unit id="plugin.tea_index.description" approved="yes">
+        <source>List and single view for teas</source>
       </trans-unit>
       <trans-unit id="plugin.tea_index.settings.tab.pagesAndFolders">
         <source>Pages and folders</source>
-      </trans-unit>
-      <trans-unit id="plugin.tea_index.settings.pagesAndFolders.singleViewPageUid">
-        <source>Page with the single view</source>
       </trans-unit>
       <trans-unit id="plugin.tea_index.settings.pagesAndFolders.storagePid">
         <source>Folders with the tea records</source>
       </trans-unit>
       <trans-unit id="plugin.tea_index.settings.pagesAndFolders.recursive">
         <source>Recursion into subfolders</source>
-      </trans-unit>
-      <trans-unit id="plugin.tea_show">
-        <source>Tea single view</source>
-      </trans-unit>
-      <trans-unit id="plugin.tea_show.description">
-        <source>Single view of one tea</source>
       </trans-unit>
       <trans-unit id="plugin.tea_frontend_editor">
         <source>Tea front-end editor</source>

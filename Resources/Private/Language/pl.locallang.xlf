@@ -4,12 +4,8 @@
     <header/>
     <body>
       <trans-unit id="plugin.tea_index" approved="yes">
-        <source>Tea list</source>
-        <target>Lista herbat</target>
-      </trans-unit>
-      <trans-unit id="plugin.tea_show" approved="yes">
-        <source>Tea single view</source>
-        <target>Widok pojedynczej herbaty</target>
+        <source>Tea plugin</source>
+        <target>Lista herbat + Widok pojedynczej herbaty</target>
       </trans-unit>
       <trans-unit id="plugin.tea_frontend_editor" approved="yes">
         <source>Tea front-end editor</source>

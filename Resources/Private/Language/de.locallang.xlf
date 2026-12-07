@@ -4,20 +4,16 @@
     <header/>
     <body>
       <trans-unit id="plugin.tea_index" approved="yes">
-        <source>Tea list</source>
-        <target>Teeliste</target>
+        <source>Tea plugin</source>
+        <target>Tee Plugin</target>
       </trans-unit>
       <trans-unit id="plugin.tea_index.description" approved="yes">
-        <source>List of all teas</source>
-        <target>Liste aller Tees</target>
+        <source>List and single view for teas</source>
+        <target>Liste- und Einzelansicht für Tees</target>
       </trans-unit>
       <trans-unit id="plugin.tea_index.settings.tab.pagesAndFolders" approved="yes">
         <source>Pages and folders</source>
         <target>Seiten und Ordner</target>
-      </trans-unit>
-      <trans-unit id="plugin.tea_index.settings.pagesAndFolders.singleViewPageUid" approved="yes">
-        <source>Page with the single view</source>
-        <target>Seite mit der Einzelansicht</target>
       </trans-unit>
       <trans-unit id="plugin.tea_index.settings.pagesAndFolders.storagePid" approved="yes">
         <source>Folders with the tea records</source>
@@ -26,14 +22,6 @@
       <trans-unit id="plugin.tea_index.settings.pagesAndFolders.recursive" approved="yes">
         <source>Recursion into subfolders</source>
         <target>Rekursion in Unterordner</target>
-      </trans-unit>
-      <trans-unit id="plugin.tea_show" approved="yes">
-        <source>Tea single view</source>
-        <target>Tee-Einzelansicht</target>
-      </trans-unit>
-      <trans-unit id="plugin.tea_show.description" approved="yes">
-        <source>Single view of one tea</source>
-        <target>Einzelansicht eines Tees</target>
       </trans-unit>
       <trans-unit id="plugin.tea_frontend_editor" approved="yes">
         <source>Tea front-end editor</source>
