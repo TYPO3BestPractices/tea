@@ -1,16 +1,20 @@
-# https://docs.github.com/en/github-ae@latest/code-security/dependabot/working-with-dependabot/automating-dependabot-with-github-actions
+# https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax
 name: auto-merge
 
 on:
-  # We're using pull_request_target instead of pull_request due to permission issues with the pull_request target:
-  # https://docs.github.com/en/code-security/dependabot/working-with-dependabot/automating-dependabot-with-github-actions#responding-to-events
-  pull_request_target:
+  pull_request:
+
+permissions: { }
 
 jobs:
   auto-merge:
     name: Dependabot auto-merge
 
     runs-on: ubuntu-26.04
+
+    permissions:
+      contents: write # required to merge to the main branch
+      pull-requests: write # required to change the state of the PR
 
     if: ${{ github.actor == 'dependabot[bot]' }}
 
