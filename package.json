@@ -21,11 +21,11 @@
 	},
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
-		"eslint": "^10.14.0",
-		"eslint-config-prettier": "^10.1.8",
+		"eslint": "^10.16.0",
+		"eslint-config-prettier": "^10.1.0",
 		"eslint-plugin-prettier": "^5.5.7",
 		"install": "^0.13.0",
-		"prettier": "^3.10.1",
+		"prettier": "^3.10.2",
 		"stylelint": "^17.16.0",
 		"stylelint-config-standard-scss": "^17.0.0",
 		"stylelint-no-browser-hacks": "^2.0.3"
