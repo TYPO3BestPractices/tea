@@ -17,14 +17,42 @@ updates:
       interval: "daily"
     allow:
       - dependency-type: "development"
+    groups:
+      php-cs-fixer/typo3-coding-standards:
+        applies-to: version-updates
+        patterns:
+          - "friendsofphp/php-cs-fixer"
+          - "typo3/coding-standards"
+        update-types:
+          - "minor"
+          - "patch"
+      phpunit/typo3-testing-framework:
+        applies-to: version-updates
+        patterns:
+          - "phpunit/*"
+          - "typo3/testing-framework"
+        update-types:
+          - "minor"
+          - "patch"
+      phpstan/rector:
+        applies-to: version-updates
+        patterns:
+          - "phpstan/*"
+          - "rector/rector"
+          - "ssch/typo3-rector*"
+        update-types:
+          - "minor"
+          - "patch"
     ignore:
-      - dependency-name: "phpunit/phpcov"
-        versions: [ ">= 11.0" ]
-      - dependency-name: "phpunit/phpunit"
-        versions: [ ">= 12.0" ]
+      - dependency-name: "phpunit/*"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "psr/*"
       - dependency-name: "symfony/*"
-        versions: [ ">= 8.0" ]
       - dependency-name: "typo3/cms-*"
+      - dependency-name: "typo3/coding-standards"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "typo3/testing-framework"
+        update-types: ["version-update:semver-major"]
     versioning-strategy: "increase"
     # adjust this number according to your own milestones if used.
     milestone: 16
