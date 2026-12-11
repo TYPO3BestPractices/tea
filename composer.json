@@ -62,7 +62,7 @@
 		"phpunit/phpunit": "11.5.58",
 		"rector/rector": "2.9.4",
 		"saschaegerer/phpstan-typo3": "2.2.0 || 3.1.0",
-		"seld/jsonlint": "1.12.2",
+		"seld/jsonlint": "1.12.3",
 		"spaze/phpstan-disallowed-calls": "4.15.1",
 		"ssch/typo3-rector": "3.18.0",
 		"ssch/typo3-rector-testing-framework": "3.0.0",
