@@ -196,8 +196,8 @@ jobs:
           - "14.3"
         composer-dependencies:
           - Max
-  check-fixers:
-    name: Check fixers
+  check-script-groups:
+    name: Check quality script groups
     runs-on: ubuntu-26.04
     steps:
       - name: Checkout
@@ -215,12 +215,18 @@ jobs:
       - name: Install composer dependencies
         run: |
           ./Build/Scripts/runTests.sh -b docker -p ${{ matrix.php-version }} -t ${{matrix.typo3-version}} -s composerUpdate${{matrix.composer-dependencies}}
-      - name: Runs all automatic code style fixes.
-        run: Build/Scripts/runTests.sh -b docker -p ${{ matrix.php-version }} -s fix
+      - name: Run quality script groups checks
+        run: |
+          Build/Scripts/runTests.sh -b docker -p ${{ matrix.php-version }} -n -s ${{ matrix.command }}
     strategy:
       fail-fast: false
       matrix:
         # For consistency, the PHP version should match the default PHP version in `runTests.sh`.
+        command:
+          - "checkStatic"
+          - "composer check:static"
+          - "composer fix"
+          - "fix"
         php-version:
           - "8.2"
         # For consistency, the TYPO3 version should match the default TYPO3 version in `runTests.sh`.
