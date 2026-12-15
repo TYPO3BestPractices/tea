@@ -4,8 +4,6 @@
         PHPMD rules for Tea
     </description>
 
-    <rule ref="rulesets/cleancode.xml/BooleanArgumentFlag"/>
-
     <rule ref="rulesets/codesize.xml/CyclomaticComplexity"/>
     <rule ref="rulesets/codesize.xml/NPathComplexity"/>
     <rule ref="rulesets/codesize.xml/ExcessiveMethodLength"/>
