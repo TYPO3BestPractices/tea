@@ -48,7 +48,7 @@
 	},
 	"require-dev": {
 		"ergebnis/composer-normalize": "2.59.0",
-		"ergebnis/phpstan-rules": "2.19.0",
+		"ergebnis/phpstan-rules": "2.20.0",
 		"friendsofphp/php-cs-fixer": "3.95.33",
 		"helmich/typo3-typoscript-lint": "3.3.0",
 		"icanhazstring/composer-unused": "0.9.8",
